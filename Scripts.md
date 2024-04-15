@@ -16,26 +16,34 @@ python parse_ncbi_datasets.py [options]
 ## Options
 The script accepts the following command-line options:
 
-- `--file`: Specifies the JSONL file to parse.
-- `--features`: Specifies the features to process.
+- `-f`/`--file`: The path to the JSONL input file to parse,
+    e.g.: `/path/to/ncbi_dataset/data/assembly_data_report.jsonl`.
+
+- `-c`/`--config`: The path to the configuration file specifying which fields
+    to output, e.g.: `/path/to/output/ncbi_datasets_eukaryota.types.yaml`.
+
+- `--features`: A file path to output processed features. If not provided, the script
+    will not process features.
+
 
 ## Examples
 Here are some examples of how to use the script:
 
 ### Parse an NCBI datasets JSONL file
-To parse a JSONL file named data.jsonl, use the following command:
+To parse a JSONL file named `assembly_data_report.jsonl`, using configuration options defined in `ncbi_datasets_eukaryota.types.yaml` use the following command:
 
 ```
-python parse_ncbi_datasets.py --file data.jsonl
+python parse_ncbi_datasets.py -f assembly_data_report.jsonl -c ncbi_datasets_eukaryota.types.yaml
 ```
 
-This will parse the data in data.jsonl and write the parsed data to a TSV file.
+This will parse the data in `assembly_data_report.jsonl` and write the parsed data to a TSV file using the file name specified in `ncbi_datasets_eukaryota.types.yaml`.
 
 ### Parse a JSONL file with features
-To parse a JSONL file named data.jsonl and process the features, use the following command:
+To parse the same JSONL file and process the features, use the following command:
 
 ```
-python parse_ncbi_datasets.py --file data.jsonl --features
+python parse_ncbi_datasets.py -f assembly_data_report.jsonl -c ncbi_datasets_eukaryota.types.yaml --features `ncbi_datasets.chromosomes.tsv`
 ```
 
-This will parse the data in data.jsonl, process the features, and write the parsed data to a TSV file.
+This will parse the data as above. For each accession the script will fetch a sequence report using NCBI datasets, and write the parsed data to a TSV file named `ncbi_datasets.chromosomes.tsv`.
+
