@@ -1,0 +1,1 @@
+[goat-data/scripts](https://github.com/genomehubs/goat-data/tree/main/scripts) contains a collection of scripts used in the daily import processes. 
