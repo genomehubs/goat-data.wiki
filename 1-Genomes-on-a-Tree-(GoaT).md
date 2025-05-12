@@ -7,7 +7,7 @@ To provide a centralised source of genome metadata and help the overall coordina
 ## How does GoaT Work?
 GoaT delivers data via an Application Programming Interface [API](https://goat.genomehubs.org/api) which feeds a Web User Interface (UI) and a Command Line Interface [goat-cli](https://github.com/genomehubs/goat-cli). The GoaT [web page](goat.genomehubs.org) provides a visual interface for the API queries, allowing data exploration and also retrieval of query results via download.
 
-### WebUI Search:
+### WebUI Search
 * The GoaT UI is hosted on goat.genomehubs.org
 > * Search box receives the query terms
 > * Generates a link interchangeable with the API request link
