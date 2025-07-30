@@ -34,8 +34,7 @@ For genome size, the median of existing summary values at the species level is u
 ## Can I download data from GoaT?
 You can and should! Under the results table, there are many options to download the data from your query (see figure). Remember that a direct download will provide you with the summary values (1 value per field), but there are options in the dropdown to retrieve all raw values per source, if you need.
 
+<img width="85" height="144" alt="Screenshot 2025-07-30 at 20 12 26" src="https://github.com/user-attachments/assets/b8f31b38-07b9-41ff-a9b2-75462fd7431b" />
 
 
-## Summary versus raw data
 
-## Direct Values versus Estimates
