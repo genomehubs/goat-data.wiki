@@ -12,7 +12,12 @@ You can find many examples of queries in the [GoaT YouTube channel](https://www.
 - attribute values (ex: project acronyms, integers, `null`, etc.) and; 
 - operators (ex: equal to `=`, not equal to `!=`, or `,`, etc.). 
 
-Columns in the result table are independent of one another, so the number of items on the resulting list will be a reflection only of the query parameters. 
+Columns in the result table are independent of one another, so the number of items on the resulting list will be a reflection only of the query parameters.
+
+Keep in mind that:
+- tables display a single summary value, not all of the possible values of an attribute for a species;
+- result fields (columns) are independently populated. For example, not all sources might provide diploid and haploid chromosome numbers for a taxon, so summary values (in this case, the modal number across all sources) might not have the expected 2:1 relationship when multiple values are available for a species.
+- direct values are the summary of real observations, whereas the ancestrally derived estimates are the propagated summaries from all observations from species sharing the closest ancestral node. For example: the modal chromosome number of all species within the same family will be reported for a species when no data is available for congeneric species.
 
 The GoaT team is working on new tutorials and encourage users to [requests tutorials](https://github.com/genomehubs/goat-data/wiki/2-About-GoaT-FAQs#where-can-i-find-tutorials) that can best address their specific needs. The tutorials will include explanations on how to interpret their queries.
 
