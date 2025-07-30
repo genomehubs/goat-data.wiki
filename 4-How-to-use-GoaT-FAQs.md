@@ -1,17 +1,36 @@
 ## How can I cite GoaT in my research?
-- Please cite the GoaT paper: https://wellcomeopenresearch.org/articles/8-24/v1
-- GoaT encourages also citing source databases for specific queries. Those can be retrieved via [custom report on GoaT Web](https://goat.genomehubs.org/search?query=tax_name%28chiroptera%29&result=taxon&includeEstimates=true&taxonomy=ncbi&report=sources&size=50#tax_name(chiroptera)) and API
+Please cite the GoaT paper: https://wellcomeopenresearch.org/articles/8-24/v1.  
+
+GoaT encourages also citing source databases for specific queries. Those can be retrieved via [custom report on GoaT Web](https://goat.genomehubs.org/search?query=tax_name%28chiroptera%29&result=taxon&includeEstimates=true&taxonomy=ncbi&report=sources&size=50#tax_name(chiroptera)) and API
 
 ![Screenshot 2025-05-08 at 01 05 49](https://github.com/user-attachments/assets/fad3c2cf-1016-426e-a2c9-1034adb5f62c)
 
 
-## How can sequencing projects contribute target and status lists to GoaT?
-- For EBP-affiliated projects and smaller projects under any INSDC umbrella bioproject, target lists can be submitted. For templates and guidelines, please visit the [‘submissions’](https://goat.genomehubs.org/submissions) page under the help tab on GoaT Web.
-- The GoaT team is currently working on a solution to best attend to smaller project status tracking needs. Keep tuned for updates.
-> * For now, if you are working on a smaller project, you can import lists of intent and progress to GoaT. However, to do this, the project must be registered under an umbrella[ bioproject](https://www.ncbi.nlm.nih.gov/bioproject/docs/faq/) ID on INSDC and ideally be linked to at least one major Earth Biogenome Project (EBP) Umbrella. Projects should contact one of the major[ initiatives](https://goat.genomehubs.org/projects) that best fit with their scope to be listed as a contributing lab.
+## How can I perform a query in GoaT and how can I interpret the output? 
+You can find many examples of queries in the [GoaT YouTube channel](https://www.youtube.com/@genomesonatree). Your query results will be a list of taxa or assemblies meeting the combination of conditions specified for the attributes, which include:
+- the attribute name; 
+- attribute values (ex: project acronyms, integers, `null`, etc.) and; 
+- operators (ex: equal to `=`, not equal to `!=`, or `,`, etc.). 
 
-## My project already has a data portal with a list of targets and detailed progress tracking. Can GoaT retrieve my data from the portal instead?
-- Yes. GoaT can access APIs and live documents and translate progress information into "GoaT-specific" terms. Reach out to[ our curators](https://goat.genomehubs.org/help/contact) to arrange direct data transfers between systems.
+Columns in the result table are independent of one another, so the number of items on the resulting list will be a reflection only of the query parameters. 
 
-## Our project is building a data portal to display progress. Can our site display live data and reports from the project pages on GoaT?
-- Yes. GoaT links from UI searches are equivalent to links from GoaT API endpoints and those can be used to feed other data systems. Reports from any metadata, including those on the[ project-dedicated pages](https://goat.genomehubs.org/projects), can be retrieved from GoaT;
+The GoaT team is working on new tutorials and encourage users to [requests tutorials](https://github.com/genomehubs/goat-data/wiki/2-About-GoaT-FAQs#where-can-i-find-tutorials) that can best address their specific needs. The tutorials will include explanations on how to interpret their queries.
+
+## What are the most important attributes in GoaT?
+This depends on the user and their needs. Data ranges from species names and synonyms to genome annotation summaries. Please contact us describing your  user-cases and we will be happy to create tutorials with a quick overview on how to best use GoaT for your needs
+
+
+## What does the ancestral genome size mean and how is it calculated?
+GoaT does not compute ancestral values, rather create summary values using the backbone taxonomy to propagate values and fill missing data across the tree.  
+
+For genome size, the median of existing summary values at the species level is used to estimate a summary value for the closest ancestral node (e.g. genus); that summary value is in turn used to fill missing values for congeners without genome size direct measurements on the database. When there is no  available summary for a genus (no species with genome size recorded), GoaT looks for the summary propagated from the closest ancestral node and uses those to fill the gaps. The assumption is that the median estimates will provide an educated guess based on phylogeny rather than blind guess when calculating sequencing effort for taxa with missing data.
+
+
+## Can I download data from GoaT?
+You can and should! Under the results table, there are many options to download the data from your query (see figure). Remember that a direct download will provide you with the summary values (1 value per field), but there are options in the dropdown to retrieve all raw values per source, if you need.
+
+
+
+## Summary versus raw data
+
+## Direct Values versus Estimates
