@@ -1,5 +1,5 @@
 ## What is GoaT?
-- GoaT is a powerful data aggregator and portal to explore and report underlying data for the eukaryotic tree of life. It indexes publicly available genomic metadata for all eukaryotic species and interpolates missing values through phylogenetic comparison.
+GoaT is a powerful data aggregator and portal to explore and report underlying data for the eukaryotic tree of life. It indexes publicly available genomic metadata for all eukaryotic species and interpolates missing values through phylogenetic comparison.
 
 ## What is an aggregator?
 - Aggregators like GoaT collate and store multiple observations for an attribute (ex. Genome size), and display a summary value representing all of the observations at the level of species (ex. the median of all reported values). That summary is in turn, propagated to other taxon ranks (ex. genus, family, etc.) and used to calculate the summary value at each ancestral node of the taxon tree. The same method is used to estimate and propagate values missing from the tree.
