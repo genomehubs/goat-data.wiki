@@ -1,6 +1,6 @@
 ## What types of data are available in GoaT?
 
-A complete list and description of attributes can be found in the [‘help’](https://goat.genomehubs.org/help) tab on GoaT Web. Below are a few examples:
+A complete list and description of attributes can be found in the [`help`](https://goat.genomehubs.org/help) tab on GoaT Web. Below are a few examples:
 * Taxon names, taxon trees, taxon ranks, taxon lineage
 * Genome and organelle assembly accessions and associated metadata
 * Summary values, Raw data and Estimates for metadata useful for planning, carrying out and reporting of genome sequencing, such as:
