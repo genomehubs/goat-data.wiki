@@ -5,7 +5,7 @@
 ![Screenshot 2025-05-08 at 01 05 49](https://github.com/user-attachments/assets/fad3c2cf-1016-426e-a2c9-1034adb5f62c)
 
 
-## How can I contribute data to GoaT?
+## How can sequencing projects contribute target and status lists to GoaT?
 - For EBP-affiliated projects and smaller projects under any INSDC umbrella bioproject, target lists can be submitted. For templates and guidelines, please visit the [‘submissions’](https://goat.genomehubs.org/submissions) page under the help tab on GoaT Web.
 - The GoaT team is currently working on a solution to best attend to smaller project status tracking needs. Keep tuned for updates.
 > * For now, if you are working on a smaller project, you can import lists of intent and progress to GoaT. However, to do this, the project must be registered under an umbrella[ bioproject](https://www.ncbi.nlm.nih.gov/bioproject/docs/faq/) ID on INSDC and ideally be linked to at least one major Earth Biogenome Project (EBP) Umbrella. Projects should contact one of the major[ initiatives](https://goat.genomehubs.org/projects) that best fit with their scope to be listed as a contributing lab.
