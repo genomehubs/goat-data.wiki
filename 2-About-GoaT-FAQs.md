@@ -27,10 +27,10 @@ If you need any help with GoaT, please visit the help page , which you can find 
 
 ***
 
-> If you cannot find your answer on the help webpage or this wiki, please [create an issue on GitHub ](https://github.com/genomehubs/goat-data/issues/new/choose)(this is our preferred method) or send an email to goat(at)genomehubs.org.
+> If you cannot find your answer on the help webpage or this wiki, please [create an issue](https://github.com/genomehubs/goat-data/issues/new/choose) or [request a tutorial](https://github.com/genomehubs/goat-data/issues/new?template=tutorial_request.yaml)  on GitHub (these are our preferred methods), or use our [tutorial request Google form](https://docs.google.com/forms/d/e/1FAIpQLSdbG7Gud8LOXTa447vcsI67SXkRE2VfWuWeJLF67cdtBQSmRg/viewform?usp=dialog).
 
 ## Where can I find tutorials?
-We have created several tutorials for you, which you can access through the [GoaT help page](https://goat.genomehubs.org/help) and [YouTube channel](https://www.youtube.com/@genomesonatree). If you have any ideas and/or requests for tutorials that are not yet available, please fill our [Tutorial Request Form on GitHub](https://github.com/genomehubs/goat-data/issues/new/choose) (preferred) or send an email to [goat(at)genomehubs.org](https://goat.genomehubs.org/mailto:goat@genomehubs.org). We will do our best to address your requests. 
+We have created several tutorials for you, which you can access through the [GoaT help page](https://goat.genomehubs.org/help), this wiki and the GoaT [YouTube channel](https://www.youtube.com/@genomesonatree). If you have any ideas and/or requests for tutorials that are not yet available, please fill our [Tutorial Request Form on GitHub](https://github.com/genomehubs/goat-data/issues/new/choose) (preferred) or on [Google forms](https://docs.google.com/forms/d/e/1FAIpQLSdbG7Gud8LOXTa447vcsI67SXkRE2VfWuWeJLF67cdtBQSmRg/viewform?usp=dialog). We will do our best to address your requests. 
 
 ## Is there a user guide or documentation available?
 Yes, we have generated for you several ‘use cases’ which can be accessed on the GoaT webpage in the [Help](https://goat.genomehubs.org/help/use_cases) tab. GoaT API has an interactive documentation [here](https://goat.genomehubs.org/api-docs/). Also, these wiki pages and FAQs, are a work in progress to document general GoaT usage and specific user requests. 
