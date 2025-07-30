@@ -29,7 +29,7 @@ Whenever a user looks for that taxon using GoaT, all of the information for it c
 
 ***
 
-## Summary versus raw data
+## Can I add data or request to add data to GoaT?
+Yes, we encourage you to suggest new sources of genome-relevant data for GoaT. GoaT sources must be publicly available so we can redirect users to it. Please [open an issue](https://github.com/genomehubs/goat-data/issues/new/choose) on GitHub providing the information on what metadata you wish to see on GoaT and where GoaT can retrieve it. For sequencing initiatives that wish to contribute target and status lists, please refer to [How can my sequencing project contribute target and status lists to GoaT?](https://github.com/genomehubs/goat-data/wiki/4-How-to-use-GoaT-FAQs#how-can-sequencing-projects-contribute-target-and-status-lists-to-goat)
 
-## Direct Values versus Estimates
 
