@@ -45,3 +45,17 @@ Will return all taxon ranks above entered taxon.
 - Sources
 - Table
 - Tree
+
+## Query for absence of data
+
+**Is there a way of interrogating GoaT to show the phyla that have no assembly data (i.e. the genome sequencing gaps)?**
+
+There are many ways to go about this. For example:
+ 
+- Querying for `assembly_level=null` to retrieve list of taxa with missing data (within INSDC) as a proxy for assembly gaps 
+[goat_link](https://goat.genomehubs.org/search?query=tax_tree%282759%5BEukaryota%5D%29%20AND%20tax_rank%28phylum%29%20AND%20assembly_level%3Dnull&result=taxon&includeEstimates=true&taxonomy=ncbi&size=100&offset=0&fields=genome_size%2Cassembly_level%2Cassembly_span%2Csequencing_status%2Clong_list&names=&ranks=#tax_tree(2759%5BEukaryota%5D)%20AND%20tax_rank(phylum)%20AND%20assembly_level%3Dnull);
+ 
+- Using the toggle on the actual columns as a filter to remove any taxon (and their descendants) with direct values for a field (note that the colour squares for direct and descendants under the column of `assembly_level` are no longer checked) 
+[goat_link](https://goat.genomehubs.org/search?query=tax_tree%282759%5BEukaryota%5D%29%20AND%20tax_rank%28phylum%29&result=taxon&includeEstimates=true&taxonomy=ncbi&size=100&offset=0&fields=genome_size%2Cassembly_level%2Cassembly_span%2Csequencing_status%2Clong_list&excludeDirect%5B0%5D=assembly_level&excludeDescendant%5B0%5D=assembly_level&emptyColumns=true#tax_tree(2759%5BEukaryota%5D)%20AND%20tax_rank(phylum)).
+
+To change the level of the query, edit the `tax_tree()` and `tax_rank()` with the desired group and level (i.e. `metazoa` and `genus`). Note that the result contains only eukaryotic taxa registered in the [NCBI taxonomy](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2759) and synonyms.  
