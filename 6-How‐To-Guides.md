@@ -1,4 +1,4 @@
-## Get taxon metadata
+## Search using taxon
 **tax_name**:
 
 Will return metadata for the exact match and synonyms of the taxon name used in the query.
@@ -33,7 +33,7 @@ Will return all taxon ranks above entered taxon.
 <img width="688" height="536" alt="Screenshot 2025-07-31 at 01 05 28" src="https://github.com/user-attachments/assets/436283a5-705c-4be0-b001-d2ce58d3efde" />
 
 
-## Get taxon metadata
+## Get assembly metadata
 - record page
 - search result tables
 - api
