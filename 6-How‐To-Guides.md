@@ -11,12 +11,11 @@ _Example of multiple results using tax_name_
 <img width="677" height="242" alt="Screenshot 2025-07-31 at 01 12 17" src="https://github.com/user-attachments/assets/7c5e93f5-ec04-4f8e-b392-f62975366021" />
 
 ***
+_Example of enforcing a single match result using tax_name and specifying the scientific name_
 &nbsp;
 
 <img width="677" height="242" alt="Screenshot 2026-02-13 at 14 55 38" src="https://github.com/user-attachments/assets/202cf281-862c-455f-b333-67d6ed3ad4a6" />
 &nbsp;
-
-_Example of enforcing a single match result using tax_name and specifying the scientific name_
 
 ***
 
